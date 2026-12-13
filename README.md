@@ -1,25 +1,38 @@
-<p align="center"><img src="./assets/banner-g1.svg" alt="Ginura Buddila. Software engineer at Concolabs. Creative problem solver. Improvise." width="100%" /></p>
+<p align="center"><img src="./assets/banner-g2.svg" alt="Ginura Buddila. Creative problem solver. Engineer, designer, set visualizer and video editor. Improvise." width="100%" /></p>
 
 Hey, I'm Ginura. I like problems that don't come with instructions.
 
-Getting a concert crowd through the gate before the music starts. Running a national awards vote that people will try to game. Turning a chess board into a quiz arena. Making a hackathon's sign-up form the first puzzle. I start with the people in the room and work back to the code. Sometimes the answer is a database rule, sometimes it's a sticky note on a fridge.
+```typescript
+const ginura = {
+  motto: "improvise",
+  builds: ["live event systems", "games", "web apps", "hardware that talks"],
+  designs: ["stage sets", "event visuals", "brands and motion"],
+  edits: ["video", "photo"],
+  produces: ["concerts", "hackathons", "tournaments", "award nights"],
+  curiousAbout: ["zoology", "astronomy"],
+} as const;
+```
+
+Getting a concert crowd through the gate before the music starts. Running a national awards vote that people will try to game. Turning a chess board into a quiz arena. Making a hackathon's sign-up form the first puzzle. Designing the stage the whole night happens on. I start with the people in the room and work back to the code, the set or the edit. Sometimes the answer is a database rule, sometimes it's a sticky note on a fridge.
 
 I chaired the All Island Schools Science Association and ran marketing and community engagement at Generation ALPHA, a youth empowerment programme. That's where I learned to improvise across events, design, sponsorships and code.
 
-<p align="center"><img src="./assets/how-i-think-g1.svg" width="100%" alt="How I think: start from the moment, borrow from anywhere, constraints are clues, improvise then harden" /></p>
+<p align="center"><img src="./assets/how-i-think-g2.svg" width="100%" alt="How I think: start from the moment, borrow from anywhere, constraints are clues, improvise then harden" /></p>
 
 ### Selected work
 
 <p align="center">
-  <a href="https://github.com/Ginura2005/relax-by-aissa"><img src="./assets/cards-g1/relax.svg" width="49%" alt="RELAX by AISSA" /></a>
-  <a href="https://github.com/Ginura2005/aissa-awards-2026-site"><img src="./assets/cards-g1/aissa-awards.svg" width="49%" alt="AISSA Awards 2026" /></a>
-  <a href="https://github.com/Ginura2005/check-and-challenge-public"><img src="./assets/cards-g1/check-and-challenge.svg" width="49%" alt="Check &amp; Challenge" /></a>
-  <a href="https://github.com/Ginura2005/Fintech-Snakes-and-ladders"><img src="./assets/cards-g1/snakes-and-ladders.svg" width="49%" alt="FinTechVerse Snakes &amp; Ladders" /></a>
-  <a href="https://github.com/Ginura2005/jeep-id-public"><img src="./assets/cards-g1/jeep-id.svg" width="49%" alt="Jeep ID" /></a>
-  <a href="https://github.com/Ginura2005/battle-of-minds"><img src="./assets/cards-g1/battle-of-minds.svg" width="49%" alt="Battle of Minds" /></a>
-  <a href="https://github.com/Ginura2005/unscrypted-terminal-registration"><img src="./assets/cards-g1/uplink.svg" width="49%" alt="UNSCRYPTED Uplink: terminal-only hackathon registration" /></a>
-  <a href="https://github.com/Ginura2005/unscrypted-terminal-registration/tree/main/web/overlord"><img src="./assets/cards-g1/overlord.svg" width="49%" alt="UNSCRYPTED Overlord: live projector screens driven from a phone" /></a>
+  <a href="https://github.com/Ginura2005/relax-by-aissa"><img src="./assets/cards-g2/relax.svg" width="49%" alt="RELAX by AISSA" /></a>
+  <a href="https://github.com/Ginura2005/aissa-awards-2026-site"><img src="./assets/cards-g2/aissa-awards.svg" width="49%" alt="AISSA Awards 2026" /></a>
+  <a href="https://github.com/Ginura2005/check-and-challenge-public"><img src="./assets/cards-g2/check-and-challenge.svg" width="49%" alt="Check &amp; Challenge" /></a>
+  <a href="https://github.com/Ginura2005/Fintech-Snakes-and-ladders"><img src="./assets/cards-g2/snakes-and-ladders.svg" width="49%" alt="FinTechVerse Snakes &amp; Ladders" /></a>
+  <a href="https://github.com/Ginura2005/jeep-id-public"><img src="./assets/cards-g2/jeep-id.svg" width="49%" alt="Jeep ID" /></a>
+  <a href="https://github.com/Ginura2005/battle-of-minds"><img src="./assets/cards-g2/battle-of-minds.svg" width="49%" alt="Battle of Minds" /></a>
+  <a href="https://github.com/Ginura2005/unscrypted-terminal-registration"><img src="./assets/cards-g2/uplink.svg" width="49%" alt="UNSCRYPTED Uplink: terminal-only hackathon registration" /></a>
+  <a href="https://github.com/Ginura2005/unscrypted-terminal-registration/tree/main/web/overlord"><img src="./assets/cards-g2/overlord.svg" width="49%" alt="UNSCRYPTED Overlord: live projector screens driven from a phone" /></a>
 </p>
+
+<p align="center"><img src="./assets/cards-g2/emerita.svg" width="99%" alt="Emerita: a smart PA system on a Raspberry Pi with a custom Linux backend, n8n webhooks, Ollama and ElevenLabs" /></p>
 
 <p align="center"><sub><code>LIVE</code>&nbsp;&nbsp;<a href="https://check-and-challenge-public.vercel.app">Check &amp; Challenge</a> &nbsp;·&nbsp; <a href="https://fintech-snakes-and-ladders.vercel.app">Snakes &amp; Ladders</a> &nbsp;·&nbsp; <a href="https://kitchen-board-snowy.vercel.app">KitchenBoard</a></sub></p>
 
@@ -38,21 +51,25 @@ I chaired the All Island Schools Science Association and ran marketing and commu
 
 </details>
 
+### Off screen
+
+<p align="center"><img src="./assets/off-screen-g2.svg" width="100%" alt="Off screen: set designer and visualizer, event production, design and video, zoology and astronomy" /></p>
+
+<p align="center"><sub>Also a Kandyan dancer, a Disrupt Asia volunteer, and a FloodSupport.org volunteer during Cyclone Ditwah, where I helped <a href="https://groundviews.org/2025/12/11/addressing-the-information-chaos-of-cyclone-ditwah/">bring order to the flood of relief information</a>.</sub></p>
+
 ### Path
 
-<p align="center"><img src="./assets/path-g1.svg" width="100%" alt="Path. Software engineer at Concolabs. Marketing and community engagement manager at Generation ALPHA. Chairman of the All Island Schools Science Association. President of the Isipathana College Astronomical Society." /></p>
-
-Off the keyboard: Kandyan dancer, astronomy quiz captain, Disrupt Asia 2025 volunteer, and a volunteer with FloodSupport.org during Cyclone Ditwah, where I helped [bring order to the flood of relief information](https://groundviews.org/2025/12/11/addressing-the-information-chaos-of-cyclone-ditwah/).
+<p align="center"><img src="./assets/path-g2.svg" width="100%" alt="Path. Software engineer at Concolabs. Marketing and community engagement manager at Generation ALPHA. Chairman of the All Island Schools Science Association. President of the Isipathana College Astronomical Society." /></p>
 
 ### Stack
 
-<p align="center"><img src="./assets/stack-g1.svg" width="100%" alt="Stack. Interface: TypeScript, React, Next.js, Tailwind. Data: Firebase, Supabase, Postgres. Tooling: Python, Vercel" /></p>
+<p align="center"><img src="./assets/stack-g2.svg" width="100%" alt="Stack. Languages: TypeScript, JavaScript, Python, Java, PHP, HTML, CSS, Bash. Interface: React, Next.js, Tailwind, shadcn/ui, Motion. Backend and data: Node.js, Spring, Firebase, Supabase, Postgres, MongoDB, MySQL, Redis, Oracle, Clerk. Cloud and metal: Google Cloud, AWS, Azure, Cloudflare, Vercel, Railway, Docker, Linux, Raspberry Pi, Git, GitHub, Actions. Automation: n8n, Apps Script, Stitch, Opal, ElevenLabs, Ollama. Design and motion: Figma, Photoshop, Illustrator, After Effects, Premiere, Lightroom." /></p>
 
-<p align="center"><sub>Mostly TypeScript and React, with Firebase or Supabase behind it. Python for scrapers, scorers and data scripts.</sub></p>
+<p align="center"><sub>From a Raspberry Pi in a box to a stage full of screens: whatever the moment needs.</sub></p>
 
 ### Activity
 
-<p align="center"><img src="./assets/languages-g1.svg" width="100%" alt="Languages across my projects" /></p>
+<p align="center"><img src="./assets/languages-g2.svg" width="100%" alt="Languages across my projects" /></p>
 
 <p align="center">
   <picture>
@@ -62,3 +79,16 @@ Off the keyboard: Kandyan dancer, astronomy quiz captain, Disrupt Asia 2025 volu
 </p>
 
 <p align="center"><sub>Some of my work is in private repos. If you want to see something, just ask.</sub></p>
+
+<p align="center">
+  <a href="https://www.linkedin.com/in/ginura-buddila"><img src="https://raw.githubusercontent.com/pheralb/svgl/main/static/library/linkedin.svg" width="32" height="32" alt="LinkedIn" title="Ginura on LinkedIn" /></a>
+</p>
+
+```text
+██╗ ███╗   ███╗ ██████╗  ██████╗   ██████╗  ██╗   ██╗ ██╗ ███████╗ ███████╗
+██║ ████╗ ████║ ██╔══██╗ ██╔══██╗ ██╔═══██╗ ██║   ██║ ██║ ██╔════╝ ██╔════╝
+██║ ██╔████╔██║ ██████╔╝ ██████╔╝ ██║   ██║ ██║   ██║ ██║ ███████╗ █████╗
+██║ ██║╚██╔╝██║ ██╔═══╝  ██╔══██╗ ██║   ██║ ╚██╗ ██╔╝ ██║ ╚════██║ ██╔══╝
+██║ ██║ ╚═╝ ██║ ██║      ██║  ██║ ╚██████╔╝  ╚████╔╝  ██║ ███████║ ███████╗
+╚═╝ ╚═╝     ╚═╝ ╚═╝      ╚═╝  ╚═╝  ╚═════╝    ╚═══╝   ╚═╝ ╚══════╝ ╚══════╝
+```
