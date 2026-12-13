@@ -46,10 +46,9 @@ Recipes as sticky notes on a fridge door. You can remix someone's recipe and vot
 
 Mostly TypeScript and React, with Firebase or Supabase behind it. Python when I need scripts or data work, and some Java from school.
 
-### Numbers
+### Activity
 
 <p>
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=Ginura2005&show_icons=true&count_private=true&include_all_commits=true&hide_border=false&border_radius=12&border_color=1e2a4a&bg_color=0b1020&title_color=38bdf8&text_color=cbd5e1&icon_color=7c5cff&ring_color=34d399&hide_title=false&custom_title=ginura%20%2F%20stats" alt="GitHub stats" />
   <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Ginura2005&layout=compact&hide_border=false&border_radius=12&border_color=1e2a4a&bg_color=0b1020&title_color=38bdf8&text_color=cbd5e1&custom_title=languages" alt="Top languages" />
 </p>
 
