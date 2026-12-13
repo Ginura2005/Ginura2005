@@ -1,135 +1,61 @@
-<p align="center">
-  <img src="./assets/header.svg" alt="Ginura Buddila — AI-assisted software engineer" width="100%" />
-</p>
+<p align="center"><img src="./assets/header.svg" alt="Ginura Buddila, software engineer at Concolabs" width="100%" /></p>
 
-<p align="center">
-  <img src="https://img.shields.io/badge/Based%20in-Sri%20Lanka-0b1020?style=flat-square&labelColor=7c5cff" alt="Based in Sri Lanka" />
-  <img src="https://img.shields.io/badge/Currently-Building%20at%20Concolabs-0b1020?style=flat-square&labelColor=38bdf8" alt="Building at Concolabs" />
-  <img src="https://img.shields.io/badge/Shipping-Live%20apps%20for%20real%20events-0b1020?style=flat-square&labelColor=34d399" alt="Shipping live apps" />
-</p>
+Hey, I'm Ginura. I work at Concolabs and build things on the side, mostly web apps for events, games and community projects around Sri Lanka.
 
-## Hi, I'm Ginura 👋
+Some of what I've built has been used at real events: a chess-plus-quiz arena for café nights and the official game for the Sri Lanka FinTech Festival 2026. I like projects where people use the thing on the day and it has to just work.
 
-I build software with AI in the loop and engineering discipline holding it together.
-I use AI to move fast from idea to working product. I keep the parts that matter strict: logic that runs on the server, tight security rules, and privacy built in from the start.
+I use AI tools a lot when I code. I'm still the one who decides how it's built and checks that it holds up.
 
-- 🏗️ Currently building at **Concolabs**
-- 🎯 I take on full products end to end: spec, design system, backend, deployment, and the event-day dashboard
-- 🧠 Interested in AI-assisted engineering, real-time apps, and tech for social impact in Sri Lanka
-- 🎓 Alumnus of Isipathana College, Colombo
+### Things I've built
 
----
+**[Check & Challenge](https://github.com/Ginura2005/check-and-challenge-public)** · [demo](https://check-and-challenge-public.vercel.app)
+Two people play rapid chess on a real board while answering quiz questions on their phones. The phone is the clock and the scoreboard. A host runs the room from a tablet.
+<sub>React, TypeScript, Firebase, Cloud Functions</sub>
 
-## 🚀 Featured work
+**[FinTechVerse Snakes & Ladders](https://github.com/Ginura2005/Fintech-Snakes-and-ladders)** · [play](https://fintech-snakes-and-ladders.vercel.app)
+The game for the Sri Lanka FinTech Festival 2026. Each account gets one official run, and the server rolls the dice so nobody can cheat from the browser.
+<sub>Next.js, Supabase, Postgres</sub>
 
-<table>
-<tr>
-<td width="50%" valign="top">
+**Jeep ID** <sub>(private)</sub>
+QR stickers for 542 safari jeeps. Scan one and you see the vehicle. Owner and driver details are only visible to officers who sign in.
+<sub>React, Firestore, Python</sub>
 
-### ♟️ Check & Challenge
-A live arena that mixes **physical rapid chess with a timed quiz**. Each player's phone is their clock, question sheet and scorekeeper. A host tablet runs boards, QR join codes, disputes and question banks for café and campus events.
+**BeyondCare** <sub>(private)</sub>
+A way to support verified children's homes in Sri Lanka without ever putting a child's name or photo online.
+<sub>Next.js, Supabase</sub>
 
-`React` `TypeScript` `Firebase RTDB` `Cloud Functions` `Zod`
-
-[**Live demo**](https://check-and-challenge-public.vercel.app) · [Source](https://github.com/Ginura2005/check-and-challenge-public)
-
-</td>
-<td width="50%" valign="top">
-
-### 🎲 Lanka FinTechVerse: Snakes & Ladders
-The digital game built for **Sri Lanka FinTech Festival 2026**. The server runs all game logic with cryptographically secure dice and allows one official attempt per account, enforced in the database. Players resume automatically if they reload or lose connection.
-
-`Next.js` `Supabase` `PostgreSQL + RLS` `OAuth`
-
-[**Play it**](https://fintech-snakes-and-ladders.vercel.app) · [Source](https://github.com/Ginura2005/Fintech-Snakes-and-ladders)
-
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
-
-### 🚙 Jeep ID
-A QR identification system for a register of **542 safari jeeps**. Public QR pages show only vehicle identity. Owner and driver details stay behind role-based access for officers. An Excel import pipeline validates the data and generates printable A4 QR label sheets.
-
-`React` `Vite` `Firestore rules` `Custom claims` `Python`
-
-<sub>Private · demo on request</sub>
-
-</td>
-<td width="50%" valign="top">
-
-### 🏠 BeyondCare
-A support platform for **verified children's homes** in Sri Lanka, designed safeguarding-first. The public site never shows child profiles, names or photos. Child-specific giving uses only opaque references. Patron, manager and admin flows sit on a Supabase schema with row-level security.
-
-`Next.js` `TypeScript` `Supabase` `RLS`
-
-<sub>Private · demo on request</sub>
-
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
-
-### 🧩 Battle of Minds
-A **team tournament that combines UNO and Chess**, with a pod stage, knockouts and volunteer-friendly scoring. Built as a live tournament companion app.
-
-`React` `Firebase` `Tailwind`
-
-<sub>Private · demo on request</sub>
-
-</td>
-<td width="50%" valign="top">
-
-### 🧊 KitchenBoard
-A collaborative recipe "fridge door" with sticky-note cards, remixable recipe versions, community voting and an approval workflow. Built for a **vibe-coding hackathon workshop**, with step-by-step build prompts included.
-
-`React 19` `TypeScript` `Tailwind 4`
-
-[**Live demo**](https://kitchen-board-snowy.vercel.app)
-
-</td>
-</tr>
-</table>
+**[KitchenBoard](https://kitchen-board-snowy.vercel.app)**
+Recipes as sticky notes on a fridge door. You can remix someone's recipe and vote on others. Made for a hackathon workshop I helped run.
+<sub>React, Tailwind</sub>
 
 <details>
-<summary><b>More things I've built</b></summary>
+<summary>A few more</summary>
 <br />
 
-| Project | What it is | Stack |
-|---|---|---|
-| **Lanka Metro Journey Planner** | Colombo journey planner that puts Sri Lanka's new Lanka Metro Transit network first, with driving fallback and fuel estimates | React · Gemini API · Leaflet |
-| **Sequoia** | Student study network and pass, with a full "warm tactile editorial" design system | React · Firebase · Tailwind |
-| **waYcation 2.0** | Travel discovery, group decision-making and hotel booking platform | Next.js · Supabase · Prisma · Leaflet |
-| **PCGuard** | Household PC controls: a web dashboard plus a Python device agent with secure pairing | Python · Firebase · Cloud Functions |
-| **Church Database** | Congregation records app with a map view | React · Firebase · Gemini API |
+- **Battle of Minds**: a team tournament that mixes UNO and chess, plus the app to run it
+- **Lanka Metro Journey Planner**: plans trips around Colombo's new metro lines, with fuel estimates for driving
+- **Sequoia**: a study network for students
+- **waYcation**: plan a trip with friends and book where to stay
+- **PCGuard**: screen-time controls for a family PC, with a small Python agent on the machine
 
 </details>
 
----
+### What I use
 
-## 🛠️ Toolbox
+<img src="https://skillicons.dev/icons?i=ts,react,nextjs,tailwind,firebase,supabase,postgres,python,vercel&theme=dark" alt="TypeScript, React, Next.js, Tailwind, Firebase, Supabase, Postgres, Python, Vercel" />
 
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=ts,js,react,nextjs,vite,tailwind,nodejs,express&perline=8" alt="Frontend and runtime" />
-  <br />
-  <img src="https://skillicons.dev/icons?i=firebase,supabase,postgres,prisma,python,java,git,vercel&perline=8" alt="Backend, data and tooling" />
+Mostly TypeScript and React, with Firebase or Supabase behind it. Python when I need scripts or data work, and some Java from school.
+
+### Numbers
+
+<p>
+  <img height="165" src="https://github-readme-stats.vercel.app/api?username=Ginura2005&show_icons=true&count_private=true&include_all_commits=true&hide_border=false&border_radius=12&border_color=1e2a4a&bg_color=0b1020&title_color=38bdf8&text_color=cbd5e1&icon_color=7c5cff&ring_color=34d399&hide_title=false&custom_title=ginura%20%2F%20stats" alt="GitHub stats" />
+  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Ginura2005&layout=compact&hide_border=false&border_radius=12&border_color=1e2a4a&bg_color=0b1020&title_color=38bdf8&text_color=cbd5e1&custom_title=languages" alt="Top languages" />
 </p>
 
-<p align="center">
-  <b>AI-assisted workflow:</b> Claude · Gemini API · Google AI Studio · agentic coding with spec-first build docs
-</p>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Ginura2005/Ginura2005/output/github-snake-dark.svg" />
+  <img alt="Contribution graph" src="https://raw.githubusercontent.com/Ginura2005/Ginura2005/output/github-snake.svg" />
+</picture>
 
----
-
-## 📈 Activity
-
-<p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Ginura2005/Ginura2005/output/github-snake-dark.svg" />
-    <img alt="Contribution graph snake" src="https://raw.githubusercontent.com/Ginura2005/Ginura2005/output/github-snake.svg" />
-  </picture>
-</p>
-
-<p align="center">
-  <sub>Most of my work lives in private repos for clients and events. Happy to walk through any of it.</sub>
-</p>
+Most of my work is in private repos. If you want to see something, just ask.
