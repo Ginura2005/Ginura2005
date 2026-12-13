@@ -1,6 +1,6 @@
 <p align="center"><img src="./assets/banner-v6.svg" alt="Ginura Buddila. Software engineer at Concolabs. Creative problem solver. Improvise." width="100%" /></p>
 
-Hey, I'm Ginura. I work at Concolabs and build things on the side, mostly web apps for events, games and community projects around Sri Lanka. Before that I was chairman of AISSA, the All Island School Science Association, and the marketing and community engagement manager for Generation ALPHA, a youth empowerment programme. That's where most of these projects started.
+Hey, I'm Ginura. I work at Concolabs and build things on the side, mostly web apps for events, games and community projects around Sri Lanka. Before that I was chairman of AISSA, the All Island School Science Association, and the marketing and community engagement manager for Generation ALPHA, a youth empowerment programme. That's where most of these projects started. When Cyclone Ditwah hit in 2025, I volunteered with the team that [brought order to the flood of relief information](https://groundviews.org/2025/12/11/addressing-the-information-chaos-of-cyclone-ditwah/).
 
 Most of what I build gets used on one big day: a ticket gate with thousands of students, an awards night with live voting, a festival game. So I build for the spike.
 
