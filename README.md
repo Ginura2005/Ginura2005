@@ -50,7 +50,7 @@ Plans trips around Colombo on the new metro routes, with a driving and fuel-cost
 
 <img src="https://skillicons.dev/icons?i=ts,react,nextjs,tailwind,firebase,supabase,postgres,python,vercel&theme=dark" alt="TypeScript, React, Next.js, Tailwind, Firebase, Supabase, Postgres, Python, Vercel" />
 
-Mostly TypeScript and React, with Firebase or Supabase behind it. Python when I need scripts or data work, and some Java from school.
+Mostly TypeScript and React, with Firebase or Supabase behind it. Python for scrapers, scorers, data scripts and the tooling around my projects.
 
 ### Activity
 
