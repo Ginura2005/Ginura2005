@@ -8,59 +8,57 @@ I use AI tools a lot when I code. I'm still the one who decides how it's built a
 
 ### Things I've built
 
-**[RELAX by AISSA](https://github.com/Ginura2005/relax-by-aissa)**
-Ticketing and gate check-in for a two-city music event: 50,000 QR codes, 40,000 printed tickets. Every ticket is its own Firestore document, so each scan is a single read and there's no server to overload.
-<sub>React, Firestore, Node scripts</sub>
+<p align="center">
+  <a href="https://github.com/Ginura2005/relax-by-aissa"><img src="./assets/cards/relax.svg" width="49%" alt="RELAX by AISSA" /></a>
+  <a href="https://github.com/Ginura2005/aissa-awards-2026-site"><img src="./assets/cards/aissa-awards.svg" width="49%" alt="AISSA Awards 2026" /></a>
+  <a href="https://github.com/Ginura2005/check-and-challenge-public"><img src="./assets/cards/check-and-challenge.svg" width="49%" alt="Check &amp; Challenge" /></a>
+  <a href="https://github.com/Ginura2005/Fintech-Snakes-and-ladders"><img src="./assets/cards/snakes-and-ladders.svg" width="49%" alt="FinTechVerse Snakes &amp; Ladders" /></a>
+  <a href="https://github.com/Ginura2005/jeep-id-public"><img src="./assets/cards/jeep-id.svg" width="49%" alt="Jeep ID" /></a>
+  <a href="https://github.com/Ginura2005/unscrypted-terminal-registration"><img src="./assets/cards/unscrypted.svg" width="49%" alt="UNSCRYPTED" /></a>
+</p>
 
-**[AISSA Awards 2026](https://github.com/Ginura2005/aissa-awards-2026-site)**
-Nominations, a live social-media leaderboard and token voting for a schools science awards. The leaderboard is one summary document, so each visitor costs one read instead of sixty. A scorer on my own PC pulls the numbers every few hours and flags suspicious jumps before anything goes live.
-<sub>React, Firebase, Python</sub>
-
-**[Check & Challenge](https://github.com/Ginura2005/check-and-challenge-public)** · [demo](https://check-and-challenge-public.vercel.app)
-Two people play rapid chess on a real board while answering quiz questions on their phones. The phone is the clock and the scoreboard. A host runs the room from a tablet.
-<sub>React, TypeScript, Firebase, Cloud Functions</sub>
-
-**[FinTechVerse Snakes & Ladders](https://github.com/Ginura2005/Fintech-Snakes-and-ladders)** · [play](https://fintech-snakes-and-ladders.vercel.app)
-The game for the Sri Lanka FinTech Festival 2026. Each account gets one official run, and the server rolls the dice so nobody can cheat from the browser.
-<sub>Next.js, Supabase, Postgres</sub>
-
-**[Jeep ID](https://github.com/Ginura2005/jeep-id-public)**
-QR stickers for 542 safari jeeps. Scan one and you see the vehicle. Owner and driver details sit in a separate collection that only signed-in officers can read.
-<sub>React, Firestore, Python</sub>
-
-**[Lanka Metro Journey Planner](https://github.com/Ginura2005/Lanka-Metro-Journey-Planner)**
-Plans trips around Colombo on the new metro routes, with a driving and fuel-cost fallback. The routing runs entirely in the browser.
-<sub>React, Leaflet</sub>
+<p align="center">
+  <sub>Try them live:
+  <a href="https://check-and-challenge-public.vercel.app">Check &amp; Challenge</a> ·
+  <a href="https://fintech-snakes-and-ladders.vercel.app">Snakes &amp; Ladders</a> ·
+  <a href="https://kitchen-board-snowy.vercel.app">KitchenBoard</a></sub>
+</p>
 
 <details>
-<summary>More</summary>
+<summary><b>More projects</b></summary>
 <br />
 
-- **[UNSCRYPTED](https://github.com/Ginura2005/unscrypted-terminal-registration)**: a hackathon you could only sign up for from the terminal, plus the projector screens we ran the day from
-- **[BeyondCare](https://github.com/Ginura2005/beyondcare-public)**: support verified children's homes without ever putting a child's name or photo online
-- **[Battle of Minds](https://github.com/Ginura2005/battle-of-minds)**: a team tournament that mixes UNO and chess, plus the app to run it on the day
-- **[KitchenBoard](https://github.com/Ginura2005/KitchenBoard)**: recipes as sticky notes on a fridge door, made for a hackathon workshop · [demo](https://kitchen-board-snowy.vercel.app)
-- **[Sequoia](https://github.com/Ginura2005/Sequoia)**: find a quiet place to study in Colombo and book a desk
-- **[waYcation](https://github.com/Ginura2005/waycation-public)**: hotel booking and group trip planning, a university team project
-- **[Lotus Agro](https://github.com/Ginura2005/lotus-agro-website)**: marketing site and admin CMS for an agritech brand
+| Project | What it is | Stack |
+|---|---|---|
+| [Lanka Metro Journey Planner](https://github.com/Ginura2005/Lanka-Metro-Journey-Planner) | Colombo trip planner on the new metro routes, routing runs in the browser | React, Leaflet |
+| [BeyondCare](https://github.com/Ginura2005/beyondcare-public) | Support verified children's homes without a child's name or photo ever going online | Next.js, Supabase |
+| [Battle of Minds](https://github.com/Ginura2005/battle-of-minds) | UNO × Chess team tournament and the app that ran it | React, Firebase |
+| [KitchenBoard](https://github.com/Ginura2005/KitchenBoard) | Recipes as sticky notes on a fridge door, for a hackathon workshop | React, Vercel |
+| [Sequoia](https://github.com/Ginura2005/Sequoia) | Find a quiet place to study in Colombo and book a desk | React, Firebase |
+| [waYcation](https://github.com/Ginura2005/waycation-public) | Hotel booking and group trip planning, a university team project | Next.js, Prisma |
+| [Lotus Agro](https://github.com/Ginura2005/lotus-agro-website) | Marketing site and admin CMS for an agritech brand | React, Firebase |
 
 </details>
 
 ### What I use
 
-<img src="https://skillicons.dev/icons?i=ts,react,nextjs,tailwind,firebase,supabase,postgres,python,vercel&theme=dark" alt="TypeScript, React, Next.js, Tailwind, Firebase, Supabase, Postgres, Python, Vercel" />
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=ts,react,nextjs,tailwind,firebase,supabase,postgres,python,vercel&theme=dark" alt="TypeScript, React, Next.js, Tailwind, Firebase, Supabase, Postgres, Python, Vercel" />
+</p>
 
-Mostly TypeScript and React, with Firebase or Supabase behind it. Python for scrapers, scorers, data scripts and the tooling around my projects.
+<p align="center">Mostly TypeScript and React, with Firebase or Supabase behind it.<br />Python for scrapers, scorers, data scripts and the tooling around my projects.</p>
 
 ### Activity
 
-<p>
-  <img height="165" src="./assets/languages.svg" alt="Languages across my projects" />
+<p align="center">
+  <img src="./assets/languages.svg" width="60%" alt="Languages across my projects" />
 </p>
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Ginura2005/Ginura2005/output/github-snake-dark.svg" />
-  <img alt="Contribution graph" src="https://raw.githubusercontent.com/Ginura2005/Ginura2005/output/github-snake.svg" />
-</picture>
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Ginura2005/Ginura2005/output/github-snake-dark.svg" />
+    <img alt="Contribution graph" src="https://raw.githubusercontent.com/Ginura2005/Ginura2005/output/github-snake.svg" width="100%" />
+  </picture>
+</p>
 
-Some of my work is in private repos. If you want to see something, just ask.
+<p align="center"><sub>Some of my work is in private repos. If you want to see something, just ask.</sub></p>
