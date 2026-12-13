@@ -1,4 +1,4 @@
-<p align="center"><img src="./assets/header.svg" alt="Ginura Buddila, software engineer at Concolabs" width="100%" /></p>
+<p align="center"><img src="./assets/banner.svg" alt="Ginura Buddila, software engineer at Concolabs" width="100%" /></p>
 
 Hey, I'm Ginura. I work at Concolabs and build things on the side, mostly web apps for events, games and community projects around Sri Lanka.
 
