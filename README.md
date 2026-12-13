@@ -1,18 +1,20 @@
-<p align="center"><img src="./assets/banner-v3.svg" alt="Ginura Buddila, software engineer at Concolabs" width="100%" /></p>
+<p align="center"><img src="./assets/banner-v4.svg" alt="Ginura Buddila. Software engineer at Concolabs. Creative problem solver. Improvise." width="100%" /></p>
 
-Hey, I'm Ginura. I work at Concolabs and build things on the side, mostly web apps for events, games and community projects around Sri Lanka.
+Hey, I'm Ginura. I work at Concolabs and build things on the side, mostly web apps for events, games and community projects around Sri Lanka. Before that I was chairman of AISSA and the marketing and community engagement manager for Generation ALPHA, which is where most of these projects started.
 
-A lot of what I build gets used on one big day: a ticket gate with thousands of students, an awards night with live voting, a festival game. So I build most of my sites without an app server. They're static files on a CDN, and the browser talks straight to Firebase or Supabase. Nothing of mine can fall over when traffic spikes, and the security rules do the job a backend would.
+Most of what I build gets used on one big day: a ticket gate with thousands of students, an awards night with live voting, a festival game. So I build for the spike.
+
+<p align="center"><img src="./assets/how-i-build.svg" width="100%" alt="How I build: static first, security rules as the backend, one read per view, and the server only where cheating matters" /></p>
 
 ### Selected work
 
 <p align="center">
-  <a href="https://github.com/Ginura2005/relax-by-aissa"><img src="./assets/cards-v3/relax.svg" width="49%" alt="RELAX by AISSA" /></a>
-  <a href="https://github.com/Ginura2005/aissa-awards-2026-site"><img src="./assets/cards-v3/aissa-awards.svg" width="49%" alt="AISSA Awards 2026" /></a>
-  <a href="https://github.com/Ginura2005/check-and-challenge-public"><img src="./assets/cards-v3/check-and-challenge.svg" width="49%" alt="Check &amp; Challenge" /></a>
-  <a href="https://github.com/Ginura2005/Fintech-Snakes-and-ladders"><img src="./assets/cards-v3/snakes-and-ladders.svg" width="49%" alt="FinTechVerse Snakes &amp; Ladders" /></a>
-  <a href="https://github.com/Ginura2005/jeep-id-public"><img src="./assets/cards-v3/jeep-id.svg" width="49%" alt="Jeep ID" /></a>
-  <a href="https://github.com/Ginura2005/unscrypted-terminal-registration"><img src="./assets/cards-v3/unscrypted.svg" width="49%" alt="UNSCRYPTED" /></a>
+  <a href="https://github.com/Ginura2005/relax-by-aissa"><img src="./assets/cards-v4/relax.svg" width="49%" alt="RELAX by AISSA" /></a>
+  <a href="https://github.com/Ginura2005/aissa-awards-2026-site"><img src="./assets/cards-v4/aissa-awards.svg" width="49%" alt="AISSA Awards 2026" /></a>
+  <a href="https://github.com/Ginura2005/check-and-challenge-public"><img src="./assets/cards-v4/check-and-challenge.svg" width="49%" alt="Check &amp; Challenge" /></a>
+  <a href="https://github.com/Ginura2005/Fintech-Snakes-and-ladders"><img src="./assets/cards-v4/snakes-and-ladders.svg" width="49%" alt="FinTechVerse Snakes &amp; Ladders" /></a>
+  <a href="https://github.com/Ginura2005/jeep-id-public"><img src="./assets/cards-v4/jeep-id.svg" width="49%" alt="Jeep ID" /></a>
+  <a href="https://github.com/Ginura2005/unscrypted-terminal-registration"><img src="./assets/cards-v4/unscrypted.svg" width="49%" alt="UNSCRYPTED" /></a>
 </p>
 
 <p align="center"><sub><code>LIVE</code>&nbsp;&nbsp;<a href="https://check-and-challenge-public.vercel.app">Check &amp; Challenge</a> &nbsp;·&nbsp; <a href="https://fintech-snakes-and-ladders.vercel.app">Snakes &amp; Ladders</a> &nbsp;·&nbsp; <a href="https://kitchen-board-snowy.vercel.app">KitchenBoard</a></sub></p>
@@ -35,13 +37,13 @@ A lot of what I build gets used on one big day: a ticket gate with thousands of 
 
 ### Stack
 
-<p align="center"><img src="https://skillicons.dev/icons?i=ts,react,nextjs,tailwind,firebase,supabase,postgres,python,vercel&theme=dark&perline=9" alt="TypeScript, React, Next.js, Tailwind, Firebase, Supabase, Postgres, Python, Vercel" /></p>
+<p align="center"><img src="./assets/stack-v4.svg" width="100%" alt="Stack. Interface: TypeScript, React, Next.js, Tailwind. Data: Firebase, Supabase, Postgres. Tooling: Python, Vercel" /></p>
 
 <p align="center"><sub>Mostly TypeScript and React, with Firebase or Supabase behind it. Python for scrapers, scorers and data scripts.</sub></p>
 
 ### Activity
 
-<p align="center"><img src="./assets/languages-v3.svg" width="100%" alt="Languages across my projects" /></p>
+<p align="center"><img src="./assets/languages-v4.svg" width="100%" alt="Languages across my projects" /></p>
 
 <p align="center">
   <picture>
