@@ -36,6 +36,7 @@ Plans trips around Colombo on the new metro routes, with a driving and fuel-cost
 <summary>More</summary>
 <br />
 
+- **[UNSCRYPTED](https://github.com/Ginura2005/unscrypted-terminal-registration)**: a hackathon you could only sign up for from the terminal, plus the projector screens we ran the day from
 - **[BeyondCare](https://github.com/Ginura2005/beyondcare-public)**: support verified children's homes without ever putting a child's name or photo online
 - **[Battle of Minds](https://github.com/Ginura2005/battle-of-minds)**: a team tournament that mixes UNO and chess, plus the app to run it on the day
 - **[KitchenBoard](https://github.com/Ginura2005/KitchenBoard)**: recipes as sticky notes on a fridge door, made for a hackathon workshop · [demo](https://kitchen-board-snowy.vercel.app)
