@@ -1,22 +1,22 @@
-<p align="center"><img src="./assets/banner-v7.svg" alt="Ginura Buddila. Software engineer at Concolabs. Creative problem solver. Improvise." width="100%" /></p>
+<p align="center"><img src="./assets/banner-v8.svg" alt="Ginura Buddila. Software engineer at Concolabs. Creative problem solver. Improvise." width="100%" /></p>
 
-Hey, I'm Ginura, a software engineer at Concolabs. On the side I build web apps for events, games and community projects around Sri Lanka.
+Hey, I'm Ginura, a software engineer at Concolabs. I like problems that don't come with instructions.
 
-Before Concolabs I chaired the All Island Schools Science Association, which grew to 140+ member schools on my watch, and ran marketing and community engagement at Generation ALPHA, a youth empowerment programme. Most of the projects below started there.
+Getting a concert crowd through the gate before the music starts. Running a national awards vote that people will try to game. Turning a chess board into a quiz arena. Making a hackathon's sign-up form the first puzzle. I start with the people in the room and work back to the code. Sometimes the answer is a database rule, sometimes it's a sticky note on a fridge.
 
-A lot of what I build gets used on one big day: a ticket gate with thousands of students, an awards night with live voting, a festival game. So I build for the spike.
+Before Concolabs I chaired the All Island Schools Science Association and ran marketing and community engagement at Generation ALPHA, a youth empowerment programme. That's where I learned to improvise across events, design, sponsorships and code.
 
-<p align="center"><img src="./assets/how-i-build-v7.svg" width="100%" alt="How I build: static first, security rules as the backend, one read per view, and the server only where cheating matters" /></p>
+<p align="center"><img src="./assets/how-i-think-v8.svg" width="100%" alt="How I think: start from the moment, borrow from anywhere, constraints are clues, improvise then harden" /></p>
 
 ### Selected work
 
 <p align="center">
-  <a href="https://github.com/Ginura2005/relax-by-aissa"><img src="./assets/cards-v7/relax.svg" width="49%" alt="RELAX by AISSA" /></a>
-  <a href="https://github.com/Ginura2005/aissa-awards-2026-site"><img src="./assets/cards-v7/aissa-awards.svg" width="49%" alt="AISSA Awards 2026" /></a>
-  <a href="https://github.com/Ginura2005/check-and-challenge-public"><img src="./assets/cards-v7/check-and-challenge.svg" width="49%" alt="Check &amp; Challenge" /></a>
-  <a href="https://github.com/Ginura2005/Fintech-Snakes-and-ladders"><img src="./assets/cards-v7/snakes-and-ladders.svg" width="49%" alt="FinTechVerse Snakes &amp; Ladders" /></a>
-  <a href="https://github.com/Ginura2005/jeep-id-public"><img src="./assets/cards-v7/jeep-id.svg" width="49%" alt="Jeep ID" /></a>
-  <a href="https://github.com/Ginura2005/unscrypted-terminal-registration"><img src="./assets/cards-v7/unscrypted.svg" width="49%" alt="UNSCRYPTED" /></a>
+  <a href="https://github.com/Ginura2005/relax-by-aissa"><img src="./assets/cards-v8/relax.svg" width="49%" alt="RELAX by AISSA" /></a>
+  <a href="https://github.com/Ginura2005/aissa-awards-2026-site"><img src="./assets/cards-v8/aissa-awards.svg" width="49%" alt="AISSA Awards 2026" /></a>
+  <a href="https://github.com/Ginura2005/check-and-challenge-public"><img src="./assets/cards-v8/check-and-challenge.svg" width="49%" alt="Check &amp; Challenge" /></a>
+  <a href="https://github.com/Ginura2005/Fintech-Snakes-and-ladders"><img src="./assets/cards-v8/snakes-and-ladders.svg" width="49%" alt="FinTechVerse Snakes &amp; Ladders" /></a>
+  <a href="https://github.com/Ginura2005/jeep-id-public"><img src="./assets/cards-v8/jeep-id.svg" width="49%" alt="Jeep ID" /></a>
+  <a href="https://github.com/Ginura2005/unscrypted-terminal-registration"><img src="./assets/cards-v8/unscrypted.svg" width="49%" alt="UNSCRYPTED" /></a>
 </p>
 
 <p align="center"><sub><code>LIVE</code>&nbsp;&nbsp;<a href="https://check-and-challenge-public.vercel.app">Check &amp; Challenge</a> &nbsp;·&nbsp; <a href="https://fintech-snakes-and-ladders.vercel.app">Snakes &amp; Ladders</a> &nbsp;·&nbsp; <a href="https://kitchen-board-snowy.vercel.app">KitchenBoard</a></sub></p>
@@ -39,19 +39,19 @@ A lot of what I build gets used on one big day: a ticket gate with thousands of 
 
 ### Path
 
-<p align="center"><img src="./assets/path-v7.svg" width="100%" alt="Path. Software engineer at Concolabs (2026 to now). Marketing and community engagement manager at Generation ALPHA (2026). Chairman of the All Island Schools Science Association (2024 to 2026). President of the Isipathana College Astronomical Society (2022 to 2023)." /></p>
+<p align="center"><img src="./assets/path-v8.svg" width="100%" alt="Path. Software engineer at Concolabs. Marketing and community engagement manager at Generation ALPHA. Chairman of the All Island Schools Science Association. President of the Isipathana College Astronomical Society." /></p>
 
-Off the keyboard: Kandyan dancer, astronomy quiz captain, 100+ volunteer hours at Disrupt Asia 2025, and a volunteer with FloodSupport.org during Cyclone Ditwah, where I helped [bring order to the flood of relief information](https://groundviews.org/2025/12/11/addressing-the-information-chaos-of-cyclone-ditwah/).
+Off the keyboard: Kandyan dancer, astronomy quiz captain, Disrupt Asia 2025 volunteer, and a volunteer with FloodSupport.org during Cyclone Ditwah, where I helped [bring order to the flood of relief information](https://groundviews.org/2025/12/11/addressing-the-information-chaos-of-cyclone-ditwah/).
 
 ### Stack
 
-<p align="center"><img src="./assets/stack-v7.svg" width="100%" alt="Stack. Interface: TypeScript, React, Next.js, Tailwind. Data: Firebase, Supabase, Postgres. Tooling: Python, Vercel" /></p>
+<p align="center"><img src="./assets/stack-v8.svg" width="100%" alt="Stack. Interface: TypeScript, React, Next.js, Tailwind. Data: Firebase, Supabase, Postgres. Tooling: Python, Vercel" /></p>
 
 <p align="center"><sub>Mostly TypeScript and React, with Firebase or Supabase behind it. Python for scrapers, scorers and data scripts.</sub></p>
 
 ### Activity
 
-<p align="center"><img src="./assets/languages-v7.svg" width="100%" alt="Languages across my projects" /></p>
+<p align="center"><img src="./assets/languages-v8.svg" width="100%" alt="Languages across my projects" /></p>
 
 <p align="center">
   <picture>
