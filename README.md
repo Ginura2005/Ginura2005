@@ -55,7 +55,7 @@ Mostly TypeScript and React, with Firebase or Supabase behind it. Python when I 
 ### Activity
 
 <p>
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Ginura2005&layout=compact&hide_border=false&border_radius=12&border_color=1e2a4a&bg_color=0b1020&title_color=38bdf8&text_color=cbd5e1&custom_title=languages" alt="Top languages" />
+  <img height="165" src="./assets/languages.svg" alt="Languages across my projects" />
 </p>
 
 <picture>
