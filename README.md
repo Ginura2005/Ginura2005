@@ -1,24 +1,24 @@
-<p align="center"><img src="./assets/banner-v9.svg" alt="Ginura Buddila. Software engineer at Concolabs. Creative problem solver. Improvise." width="100%" /></p>
+<p align="center"><img src="./assets/banner-g1.svg" alt="Ginura Buddila. Software engineer at Concolabs. Creative problem solver. Improvise." width="100%" /></p>
 
-Hey, I'm Ginura, a software engineer at Concolabs. I like problems that don't come with instructions.
+Hey, I'm Ginura. I like problems that don't come with instructions.
 
 Getting a concert crowd through the gate before the music starts. Running a national awards vote that people will try to game. Turning a chess board into a quiz arena. Making a hackathon's sign-up form the first puzzle. I start with the people in the room and work back to the code. Sometimes the answer is a database rule, sometimes it's a sticky note on a fridge.
 
-Before Concolabs I chaired the All Island Schools Science Association and ran marketing and community engagement at Generation ALPHA, a youth empowerment programme. That's where I learned to improvise across events, design, sponsorships and code.
+I chaired the All Island Schools Science Association and ran marketing and community engagement at Generation ALPHA, a youth empowerment programme. That's where I learned to improvise across events, design, sponsorships and code.
 
-<p align="center"><img src="./assets/how-i-think-v9.svg" width="100%" alt="How I think: start from the moment, borrow from anywhere, constraints are clues, improvise then harden" /></p>
+<p align="center"><img src="./assets/how-i-think-g1.svg" width="100%" alt="How I think: start from the moment, borrow from anywhere, constraints are clues, improvise then harden" /></p>
 
 ### Selected work
 
 <p align="center">
-  <a href="https://github.com/Ginura2005/relax-by-aissa"><img src="./assets/cards-v9/relax.svg" width="49%" alt="RELAX by AISSA" /></a>
-  <a href="https://github.com/Ginura2005/aissa-awards-2026-site"><img src="./assets/cards-v9/aissa-awards.svg" width="49%" alt="AISSA Awards 2026" /></a>
-  <a href="https://github.com/Ginura2005/check-and-challenge-public"><img src="./assets/cards-v9/check-and-challenge.svg" width="49%" alt="Check &amp; Challenge" /></a>
-  <a href="https://github.com/Ginura2005/Fintech-Snakes-and-ladders"><img src="./assets/cards-v9/snakes-and-ladders.svg" width="49%" alt="FinTechVerse Snakes &amp; Ladders" /></a>
-  <a href="https://github.com/Ginura2005/jeep-id-public"><img src="./assets/cards-v9/jeep-id.svg" width="49%" alt="Jeep ID" /></a>
-  <a href="https://github.com/Ginura2005/battle-of-minds"><img src="./assets/cards-v9/battle-of-minds.svg" width="49%" alt="Battle of Minds" /></a>
-  <a href="https://github.com/Ginura2005/unscrypted-terminal-registration"><img src="./assets/cards-v9/unscrypted-uplink.svg" width="49%" alt="UNSCRYPTED Uplink: terminal-only hackathon registration" /></a>
-  <a href="https://github.com/Ginura2005/unscrypted-terminal-registration/tree/main/web/overlord"><img src="./assets/cards-v9/overlord.svg" width="49%" alt="UNSCRYPTED Overlord: live projector screens driven from a phone" /></a>
+  <a href="https://github.com/Ginura2005/relax-by-aissa"><img src="./assets/cards-g1/relax.svg" width="49%" alt="RELAX by AISSA" /></a>
+  <a href="https://github.com/Ginura2005/aissa-awards-2026-site"><img src="./assets/cards-g1/aissa-awards.svg" width="49%" alt="AISSA Awards 2026" /></a>
+  <a href="https://github.com/Ginura2005/check-and-challenge-public"><img src="./assets/cards-g1/check-and-challenge.svg" width="49%" alt="Check &amp; Challenge" /></a>
+  <a href="https://github.com/Ginura2005/Fintech-Snakes-and-ladders"><img src="./assets/cards-g1/snakes-and-ladders.svg" width="49%" alt="FinTechVerse Snakes &amp; Ladders" /></a>
+  <a href="https://github.com/Ginura2005/jeep-id-public"><img src="./assets/cards-g1/jeep-id.svg" width="49%" alt="Jeep ID" /></a>
+  <a href="https://github.com/Ginura2005/battle-of-minds"><img src="./assets/cards-g1/battle-of-minds.svg" width="49%" alt="Battle of Minds" /></a>
+  <a href="https://github.com/Ginura2005/unscrypted-terminal-registration"><img src="./assets/cards-g1/uplink.svg" width="49%" alt="UNSCRYPTED Uplink: terminal-only hackathon registration" /></a>
+  <a href="https://github.com/Ginura2005/unscrypted-terminal-registration/tree/main/web/overlord"><img src="./assets/cards-g1/overlord.svg" width="49%" alt="UNSCRYPTED Overlord: live projector screens driven from a phone" /></a>
 </p>
 
 <p align="center"><sub><code>LIVE</code>&nbsp;&nbsp;<a href="https://check-and-challenge-public.vercel.app">Check &amp; Challenge</a> &nbsp;·&nbsp; <a href="https://fintech-snakes-and-ladders.vercel.app">Snakes &amp; Ladders</a> &nbsp;·&nbsp; <a href="https://kitchen-board-snowy.vercel.app">KitchenBoard</a></sub></p>
@@ -40,19 +40,19 @@ Before Concolabs I chaired the All Island Schools Science Association and ran ma
 
 ### Path
 
-<p align="center"><img src="./assets/path-v9.svg" width="100%" alt="Path. Software engineer at Concolabs. Marketing and community engagement manager at Generation ALPHA. Chairman of the All Island Schools Science Association. President of the Isipathana College Astronomical Society." /></p>
+<p align="center"><img src="./assets/path-g1.svg" width="100%" alt="Path. Software engineer at Concolabs. Marketing and community engagement manager at Generation ALPHA. Chairman of the All Island Schools Science Association. President of the Isipathana College Astronomical Society." /></p>
 
 Off the keyboard: Kandyan dancer, astronomy quiz captain, Disrupt Asia 2025 volunteer, and a volunteer with FloodSupport.org during Cyclone Ditwah, where I helped [bring order to the flood of relief information](https://groundviews.org/2025/12/11/addressing-the-information-chaos-of-cyclone-ditwah/).
 
 ### Stack
 
-<p align="center"><img src="./assets/stack-v9.svg" width="100%" alt="Stack. Interface: TypeScript, React, Next.js, Tailwind. Data: Firebase, Supabase, Postgres. Tooling: Python, Vercel" /></p>
+<p align="center"><img src="./assets/stack-g1.svg" width="100%" alt="Stack. Interface: TypeScript, React, Next.js, Tailwind. Data: Firebase, Supabase, Postgres. Tooling: Python, Vercel" /></p>
 
 <p align="center"><sub>Mostly TypeScript and React, with Firebase or Supabase behind it. Python for scrapers, scorers and data scripts.</sub></p>
 
 ### Activity
 
-<p align="center"><img src="./assets/languages-v9.svg" width="100%" alt="Languages across my projects" /></p>
+<p align="center"><img src="./assets/languages-g1.svg" width="100%" alt="Languages across my projects" /></p>
 
 <p align="center">
   <picture>
