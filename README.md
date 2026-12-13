@@ -18,7 +18,7 @@ Before Concolabs I chaired the All Island Schools Science Association and ran ma
   <a href="https://github.com/Ginura2005/jeep-id-public"><img src="./assets/cards-v9/jeep-id.svg" width="49%" alt="Jeep ID" /></a>
   <a href="https://github.com/Ginura2005/battle-of-minds"><img src="./assets/cards-v9/battle-of-minds.svg" width="49%" alt="Battle of Minds" /></a>
   <a href="https://github.com/Ginura2005/unscrypted-terminal-registration"><img src="./assets/cards-v9/unscrypted-uplink.svg" width="49%" alt="UNSCRYPTED Uplink: terminal-only hackathon registration" /></a>
-  <a href="https://github.com/Ginura2005/unscrypted-terminal-registration/tree/main/web/overlord"><img src="./assets/cards-v9/unscrypted-overlord.svg" width="49%" alt="UNSCRYPTED Overlord: live projector screens driven from a phone" /></a>
+  <a href="https://github.com/Ginura2005/unscrypted-terminal-registration/tree/main/web/overlord"><img src="./assets/cards-v9/overlord.svg" width="49%" alt="UNSCRYPTED Overlord: live projector screens driven from a phone" /></a>
 </p>
 
 <p align="center"><sub><code>LIVE</code>&nbsp;&nbsp;<a href="https://check-and-challenge-public.vercel.app">Check &amp; Challenge</a> &nbsp;·&nbsp; <a href="https://fintech-snakes-and-ladders.vercel.app">Snakes &amp; Ladders</a> &nbsp;·&nbsp; <a href="https://kitchen-board-snowy.vercel.app">KitchenBoard</a></sub></p>
