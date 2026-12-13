@@ -2,11 +2,19 @@
 
 Hey, I'm Ginura. I work at Concolabs and build things on the side, mostly web apps for events, games and community projects around Sri Lanka.
 
-Some of what I've built has been used at real events: a chess-plus-quiz arena for café nights and the official game for the Sri Lanka FinTech Festival 2026. I like projects where people use the thing on the day and it has to just work.
+A lot of what I build gets used on one big day: a ticket gate with thousands of students, an awards night with live voting, a festival game. So I build most of my sites without an app server. They're static files on a CDN, and the browser talks straight to Firebase or Supabase. Nothing of mine can fall over when traffic spikes, and the security rules do the job a backend would.
 
 I use AI tools a lot when I code. I'm still the one who decides how it's built and checks that it holds up.
 
 ### Things I've built
+
+**[RELAX by AISSA](https://github.com/Ginura2005/relax-by-aissa)**
+Ticketing and gate check-in for a two-city music event: 50,000 QR codes, 40,000 printed tickets. Every ticket is its own Firestore document, so each scan is a single read and there's no server to overload.
+<sub>React, Firestore, Node scripts</sub>
+
+**[AISSA Awards 2026](https://github.com/Ginura2005/aissa-awards-2026-site)**
+Nominations, a live social-media leaderboard and token voting for a schools science awards. The leaderboard is one summary document, so each visitor costs one read instead of sixty. A scorer on my own PC pulls the numbers every few hours and flags suspicious jumps before anything goes live.
+<sub>React, Firebase, Python</sub>
 
 **[Check & Challenge](https://github.com/Ginura2005/check-and-challenge-public)** · [demo](https://check-and-challenge-public.vercel.app)
 Two people play rapid chess on a real board while answering quiz questions on their phones. The phone is the clock and the scoreboard. A host runs the room from a tablet.
@@ -16,27 +24,24 @@ Two people play rapid chess on a real board while answering quiz questions on th
 The game for the Sri Lanka FinTech Festival 2026. Each account gets one official run, and the server rolls the dice so nobody can cheat from the browser.
 <sub>Next.js, Supabase, Postgres</sub>
 
-**Jeep ID** <sub>(private)</sub>
-QR stickers for 542 safari jeeps. Scan one and you see the vehicle. Owner and driver details are only visible to officers who sign in.
+**[Jeep ID](https://github.com/Ginura2005/jeep-id-public)**
+QR stickers for 542 safari jeeps. Scan one and you see the vehicle. Owner and driver details sit in a separate collection that only signed-in officers can read.
 <sub>React, Firestore, Python</sub>
 
-**BeyondCare** <sub>(private)</sub>
-A way to support verified children's homes in Sri Lanka without ever putting a child's name or photo online.
-<sub>Next.js, Supabase</sub>
-
-**[KitchenBoard](https://kitchen-board-snowy.vercel.app)**
-Recipes as sticky notes on a fridge door. You can remix someone's recipe and vote on others. Made for a hackathon workshop I helped run.
-<sub>React, Tailwind</sub>
+**[Lanka Metro Journey Planner](https://github.com/Ginura2005/Lanka-Metro-Journey-Planner)**
+Plans trips around Colombo on the new metro routes, with a driving and fuel-cost fallback. The routing runs entirely in the browser.
+<sub>React, Leaflet</sub>
 
 <details>
-<summary>A few more</summary>
+<summary>More</summary>
 <br />
 
-- **Battle of Minds**: a team tournament that mixes UNO and chess, plus the app to run it
-- **Lanka Metro Journey Planner**: plans trips around Colombo's new metro lines, with fuel estimates for driving
-- **Sequoia**: a study network for students
-- **waYcation**: plan a trip with friends and book where to stay
-- **PCGuard**: screen-time controls for a family PC, with a small Python agent on the machine
+- **[BeyondCare](https://github.com/Ginura2005/beyondcare-public)**: support verified children's homes without ever putting a child's name or photo online
+- **[Battle of Minds](https://github.com/Ginura2005/battle-of-minds)**: a team tournament that mixes UNO and chess, plus the app to run it on the day
+- **[KitchenBoard](https://github.com/Ginura2005/KitchenBoard)**: recipes as sticky notes on a fridge door, made for a hackathon workshop · [demo](https://kitchen-board-snowy.vercel.app)
+- **[Sequoia](https://github.com/Ginura2005/Sequoia)**: find a quiet place to study in Colombo and book a desk
+- **[waYcation](https://github.com/Ginura2005/waycation-public)**: hotel booking and group trip planning, a university team project
+- **[Lotus Agro](https://github.com/Ginura2005/lotus-agro-website)**: marketing site and admin CMS for an agritech brand
 
 </details>
 
@@ -57,4 +62,4 @@ Mostly TypeScript and React, with Firebase or Supabase behind it. Python when I 
   <img alt="Contribution graph" src="https://raw.githubusercontent.com/Ginura2005/Ginura2005/output/github-snake.svg" />
 </picture>
 
-Most of my work is in private repos. If you want to see something, just ask.
+Some of my work is in private repos. If you want to see something, just ask.
